@@ -1,0 +1,259 @@
+{
+  "version": "1.0.0",
+  "classifierVersion": "rules-1.0.0",
+  "results": [
+    {
+      "id": "personal-gmail-conversational",
+      "priority": "GREEN",
+      "category": "Personal",
+      "confidence": 0.75,
+      "explanation": "Personal message from a free email provider with no action signals.",
+      "suggestedAction": "No action required; reply at your convenience.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "work-meeting-review",
+      "priority": "YELLOW",
+      "category": "Work",
+      "confidence": 0.76,
+      "explanation": "Work-related message (8 work signals).",
+      "suggestedAction": "Check the deadline and respond promptly.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "academic-deadline-7-days",
+      "priority": "YELLOW",
+      "category": "Academic",
+      "confidence": 0.95,
+      "explanation": "Academic email from an institutional domain with a deadline around 2026-03-05.",
+      "suggestedAction": "Add to your plan and prepare for this academic item.",
+      "detectedDeadline": "2026-03-05",
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "academic-deadline-within-72h",
+      "priority": "RED",
+      "category": "Academic",
+      "confidence": 0.95,
+      "explanation": "Academic email from an institutional domain with a deadline around 2026-03-03.",
+      "suggestedAction": "Act before the deadline — review requirements and submit early.",
+      "detectedDeadline": "2026-03-03",
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "interview-with-date",
+      "priority": "RED",
+      "category": "Job/Career",
+      "confidence": 0.92,
+      "explanation": "Interview invitation with a scheduled date (2026-03-04).",
+      "suggestedAction": "Confirm the interview and prepare; check the scheduled date and time.",
+      "detectedDeadline": "2026-03-04",
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "interview-without-date",
+      "priority": "YELLOW",
+      "category": "Job/Career",
+      "confidence": 0.72,
+      "explanation": "Interview-related message without a confirmed date.",
+      "suggestedAction": "Reply to schedule the interview and propose available slots.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "recruiter-unknown-sender",
+      "priority": "YELLOW",
+      "category": "Job/Career",
+      "confidence": 0.78,
+      "explanation": "Recruiter outreach about a potential opportunity.",
+      "suggestedAction": "Review the role and decide whether to respond to the recruiter.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "finance-invoice-due-date",
+      "priority": "YELLOW",
+      "category": "Finance/Billing",
+      "confidence": 0.88,
+      "explanation": "Routine financial/statement message referencing 2026-03-08.",
+      "suggestedAction": "Keep for your records; no action needed.",
+      "detectedDeadline": "2026-03-08",
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "finance-statement-no-action",
+      "priority": "GREEN",
+      "category": "Finance/Billing",
+      "confidence": 0.72,
+      "explanation": "Routine financial/statement message with no action required.",
+      "suggestedAction": "Keep for your records; no action needed.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "promotion-multi-signals",
+      "priority": null,
+      "category": "Promotions",
+      "confidence": 0.84,
+      "explanation": "Marketing/promotional content (7 promotional signals). Excluded from priority.",
+      "suggestedAction": "No action required. Review only if you are interested.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "newsletter-format",
+      "priority": null,
+      "category": "Newsletters",
+      "confidence": 0.85,
+      "explanation": "Newsletter/digest format (matched \"newsletter\"). Bulk mail is excluded from priority.",
+      "suggestedAction": "Read later if useful; no action required.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "notification-automated",
+      "priority": "GREEN",
+      "category": "Notifications",
+      "confidence": 0.85,
+      "explanation": "Automated/transactional notification with no action or deadline.",
+      "suggestedAction": "No action required.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "spam-obvious",
+      "priority": null,
+      "category": "Spam",
+      "confidence": 0.89,
+      "explanation": "Unsolicited bulk/scam content (7 spam signals). Excluded from priority.",
+      "suggestedAction": "No action required. Do not engage.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "phishing-brand-impersonation",
+      "priority": null,
+      "category": "Suspected Phishing",
+      "confidence": 0.92,
+      "explanation": "Potential phishing: sender claims to be \"paypal\" but the domain \"paypal-verify.info\" is not the official paypal.com; unusual sender domain ending; asks you to verify credentials or account details; uses pressure/urgency language.",
+      "suggestedAction": "Do not click links or enter credentials. Verify the sender through an official channel before acting.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "phishing-dark-pattern-promo",
+      "priority": null,
+      "category": "Suspected Phishing",
+      "confidence": 0.5,
+      "explanation": "Potential phishing: unusual sender domain ending; asks you to verify credentials or account details.",
+      "suggestedAction": "Do not click links or enter credentials. Verify the sender through an official channel before acting.",
+      "detectedDeadline": null,
+      "needsReview": true,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "urgent-word-alone-newsletter",
+      "priority": null,
+      "category": "Newsletters",
+      "confidence": 0.85,
+      "explanation": "Newsletter/digest format (matched \"newsletter\"). Bulk mail is excluded from priority.",
+      "suggestedAction": "Read later if useful; no action required.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "conflicting-academic-finance",
+      "priority": "GREEN",
+      "category": "Academic",
+      "confidence": 0.9,
+      "explanation": "Academic email from an institutional domain.",
+      "suggestedAction": "No immediate action needed; keep for reference.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "missing-sender",
+      "priority": "YELLOW",
+      "category": "Work",
+      "confidence": 0.76,
+      "explanation": "Work-related message (3 work signals).",
+      "suggestedAction": "Check the deadline and respond promptly.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "empty-subject-personal",
+      "priority": "GREEN",
+      "category": "Personal",
+      "confidence": 0.75,
+      "explanation": "Personal message from a free email provider with no action signals.",
+      "suggestedAction": "No action required; reply at your convenience.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "missing-snippet-notification",
+      "priority": "GREEN",
+      "category": "Notifications",
+      "confidence": 0.85,
+      "explanation": "Automated/transactional notification with no action or deadline.",
+      "suggestedAction": "No action required.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "malformed-from-address",
+      "priority": "GREEN",
+      "category": "Notifications",
+      "confidence": 0.75,
+      "explanation": "Automated/transactional notification with no action or deadline.",
+      "suggestedAction": "No action required.",
+      "detectedDeadline": null,
+      "needsReview": false,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "borderline-other-review",
+      "priority": "GREEN",
+      "category": "Other",
+      "confidence": 0.35,
+      "explanation": "Signals were insufficient to classify this email confidently; flagged for review.",
+      "suggestedAction": "Review this email and set the correct category and priority.",
+      "detectedDeadline": null,
+      "needsReview": true,
+      "classifierVersion": "rules-1.0.0"
+    },
+    {
+      "id": "ambiguous-deadline-review",
+      "priority": "GREEN",
+      "category": "Academic",
+      "confidence": 0.9,
+      "explanation": "Academic email from an institutional domain.",
+      "suggestedAction": "No immediate action needed; keep for reference.",
+      "detectedDeadline": null,
+      "needsReview": true,
+      "classifierVersion": "rules-1.0.0"
+    }
+  ]
+}

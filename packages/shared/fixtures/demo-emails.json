@@ -1,0 +1,1546 @@
+{
+  "version": "1.0.0",
+  "accountId": "demo-gmail-account",
+  "accountAddress": "demo.student@smartmail.demo",
+  "emails": [
+    {
+      "id": "em-acad-1",
+      "providerMessageId": "m-acad-1",
+      "threadId": "t-acad-1",
+      "from": {
+        "name": "Prof. Ananya Rao",
+        "address": "ananya.rao@nitw.ac.in"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "DBMS Assignment 3 submission deadline",
+      "snippet": "Please submit your assignment before the deadline.",
+      "body": "Dear students, the submission deadline for Assignment 3 is {{longdate:2}}. Submit via the course portal. Late submissions will incur a penalty.",
+      "receivedAtOffsetDays": -1,
+      "hour": 10,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Academic",
+        "priority": "RED"
+      }
+    },
+    {
+      "id": "em-acad-2",
+      "providerMessageId": "m-acad-2",
+      "threadId": "t-acad-2",
+      "from": {
+        "name": "Examination Cell",
+        "address": "exams@university.edu"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "End semester examination schedule released",
+      "snippet": "The exam schedule for this semester is now available.",
+      "body": "The examination schedule has been published. Your first exam is on {{longdate:4}}. Please check the seating plan on the portal.",
+      "receivedAtOffsetDays": -2,
+      "hour": 8,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": true,
+      "expected": {
+        "category": "Academic",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-acad-3",
+      "providerMessageId": "m-acad-3",
+      "threadId": "t-acad-3",
+      "from": {
+        "name": "Course Portal",
+        "address": "no-reply@coursemate.edu"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "New lecture notes uploaded",
+      "snippet": "Week 6 lecture notes are available.",
+      "body": "Week 6 lecture slides and the course syllabus update have been uploaded to the portal. No action needed.",
+      "receivedAtOffsetDays": -4,
+      "hour": 16,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Academic",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-acad-4",
+      "providerMessageId": "m-acad-4",
+      "threadId": null,
+      "from": {
+        "name": "Prof. Meera Iyer",
+        "address": "meera.iyer@college.edu"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Project viva reschedule",
+      "snippet": "The viva has been moved.",
+      "body": "The project viva is rescheduled to {{longdate:5}}. Please confirm your slot and prepare your presentation.",
+      "receivedAtOffsetDays": -1,
+      "hour": 12,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Academic",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-acad-5",
+      "providerMessageId": "m-acad-5",
+      "threadId": null,
+      "from": {
+        "name": "Library Services",
+        "address": "library@university.edu"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Overdue book reminder",
+      "snippet": "A borrowed book is overdue.",
+      "body": "The book \"Operating System Concepts\" is overdue. Please return it before the deadline to avoid a fine.",
+      "receivedAtOffsetDays": -5,
+      "hour": 11,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Academic",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-acad-6",
+      "providerMessageId": "m-acad-6",
+      "threadId": null,
+      "from": {
+        "name": "Prof. R. Nair",
+        "address": "rnair@institute.ac.in"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Quiz on operating systems — scheduled",
+      "snippet": "Prepare for the quiz.",
+      "body": "There will be a graded quiz on operating systems {{longdate:4}} covering scheduling and memory management. Attendance is mandatory.",
+      "receivedAtOffsetDays": -2,
+      "hour": 9,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Academic",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-acad-7",
+      "providerMessageId": "m-acad-7",
+      "threadId": null,
+      "from": {
+        "name": "Prof. Kumar",
+        "address": "kumar@university.edu"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Thesis submission deadline is at the end of the month",
+      "snippet": "Discussing the final deadline.",
+      "body": "As discussed, the final thesis submission deadline is at the end of the month. Let me know if you need an extension.",
+      "receivedAtOffsetDays": -3,
+      "hour": 15,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Academic",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-acad-8",
+      "providerMessageId": "m-acad-8",
+      "threadId": null,
+      "from": {
+        "name": "Scholarship Office",
+        "address": "scholarships@university.edu"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Merit scholarship application open",
+      "snippet": "Apply for the merit scholarship.",
+      "body": "Applications for the merit scholarship are open. The application deadline is {{isodate:10}}. Submit your marks and recommendation letter.",
+      "receivedAtOffsetDays": -6,
+      "hour": 10,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Academic",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-job-1",
+      "providerMessageId": "m-job-1",
+      "threadId": "t-job-1",
+      "from": {
+        "name": "Neha Sharma, Talent Acquisition",
+        "address": "neha.sharma@brightstack.io"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Interview invitation — Software Engineer Intern",
+      "snippet": "We would like to schedule your interview.",
+      "body": "Hi, thank you for applying. We would like to invite you to an interview for the Software Engineer Intern role on {{longdate:3}} at 11:00. Please confirm your availability.",
+      "receivedAtOffsetDays": -1,
+      "hour": 9,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "RED"
+      }
+    },
+    {
+      "id": "em-job-2",
+      "providerMessageId": "m-job-2",
+      "threadId": null,
+      "from": {
+        "name": "Arjun Verma",
+        "address": "arjun.verma@techhunters.co"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Exciting opportunity for a backend role",
+      "snippet": "Your profile caught our attention.",
+      "body": "I'm a recruiter and came across your profile. We have an opening for a backend role. Are you open to a quick call this week?",
+      "receivedAtOffsetDays": -2,
+      "hour": 14,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-job-3",
+      "providerMessageId": "m-job-3",
+      "threadId": null,
+      "from": {
+        "name": "Careers at NovaSoft",
+        "address": "careers@novasoft.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Update on your application",
+      "snippet": "Thank you for your application.",
+      "body": "Thank you for your application to the graduate program. Your application is under review and we will update you soon.",
+      "receivedAtOffsetDays": -3,
+      "hour": 11,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-job-4",
+      "providerMessageId": "m-job-4",
+      "threadId": null,
+      "from": {
+        "name": "Priya Menon",
+        "address": "priya.menon@datacore.in"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Interview — please confirm a slot",
+      "snippet": "Let us know your availability for an interview.",
+      "body": "We would like to schedule an interview for the data analyst position. We don't have a fixed date yet. Could you share your available slots this week?",
+      "receivedAtOffsetDays": -1,
+      "hour": 15,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-job-5",
+      "providerMessageId": "m-job-5",
+      "threadId": null,
+      "from": {
+        "name": "HR, Zenith Labs",
+        "address": "hr@zenithlabs.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Offer letter and next steps",
+      "snippet": "We are pleased to share your offer.",
+      "body": "We are pleased to offer you the position of Junior Developer. Please review the offer letter and respond within 5 days.",
+      "receivedAtOffsetDays": -1,
+      "hour": 18,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": true,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "RED"
+      }
+    },
+    {
+      "id": "em-job-6",
+      "providerMessageId": "m-job-6",
+      "threadId": null,
+      "from": {
+        "name": "Kavya R",
+        "address": "kavya@hiresphere.io"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Introducing myself — recruiter at HireSphere",
+      "snippet": "I help students find internships.",
+      "body": "Hello, I am a recruiter at HireSphere and I work with students on internship opportunities. I have a role that might interest you.",
+      "receivedAtOffsetDays": -4,
+      "hour": 13,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-job-7",
+      "providerMessageId": "m-job-7",
+      "threadId": null,
+      "from": {
+        "name": "Hiring Team",
+        "address": "no-reply@jobportal.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Your application was not shortlisted",
+      "snippet": "Thank you for applying.",
+      "body": "Thank you for your application. After careful review we will not be moving forward at this time. We encourage you to apply again.",
+      "receivedAtOffsetDays": -5,
+      "hour": 10,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-job-8",
+      "providerMessageId": "m-job-8",
+      "threadId": null,
+      "from": {
+        "name": "Rahul Das",
+        "address": "rahul.das@cloudpeak.dev"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Screening call for the internship",
+      "snippet": "Shortlisted for a screening call.",
+      "body": "You have been shortlisted for a screening call. Please book a slot on {{longdate:8}} using the link. The call will last 30 minutes.",
+      "receivedAtOffsetDays": -2,
+      "hour": 12,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Job/Career",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-fin-1",
+      "providerMessageId": "m-fin-1",
+      "threadId": null,
+      "from": {
+        "name": "HDFC Bank",
+        "address": "statements@hdfcbank.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Your monthly account statement",
+      "snippet": "Your statement is attached.",
+      "body": "Dear customer, your monthly account statement is attached. No action is required. Thank you for banking with us.",
+      "receivedAtOffsetDays": -6,
+      "hour": 7,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": true,
+      "expected": {
+        "category": "Finance/Billing",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-fin-2",
+      "providerMessageId": "m-fin-2",
+      "threadId": null,
+      "from": {
+        "name": "Credit Card Services",
+        "address": "billing@citybank.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Payment due — action required",
+      "snippet": "Your payment is due soon.",
+      "body": "Your minimum due amount is past the reminder window. Please make the payment before {{longdate:2}}. Action required to avoid a late fee.",
+      "receivedAtOffsetDays": -1,
+      "hour": 8,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Finance/Billing",
+        "priority": "RED"
+      }
+    },
+    {
+      "id": "em-fin-3",
+      "providerMessageId": "m-fin-3",
+      "threadId": null,
+      "from": {
+        "name": "CloudHost Invoices",
+        "address": "invoice@cloudhost.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Invoice INV-2043 for your subscription",
+      "snippet": "New invoice available.",
+      "body": "Your invoice for this month is available. The subscription renewal will be billed on {{longdate:12}}. No action required.",
+      "receivedAtOffsetDays": -3,
+      "hour": 9,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": true,
+      "expected": {
+        "category": "Finance/Billing",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-fin-4",
+      "providerMessageId": "m-fin-4",
+      "threadId": null,
+      "from": {
+        "name": "Payment Gateway",
+        "address": "alerts@payflow.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Transaction declined",
+      "snippet": "A recent transaction was declined.",
+      "body": "Your recent transaction of 1,499 was declined. Please update your payment method to continue using the service.",
+      "receivedAtOffsetDays": -1,
+      "hour": 20,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Finance/Billing",
+        "priority": "RED"
+      }
+    },
+    {
+      "id": "em-fin-5",
+      "providerMessageId": "m-fin-5",
+      "threadId": null,
+      "from": {
+        "name": "State Utilities Board",
+        "address": "billing@statepower.in"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Electricity bill for the current cycle",
+      "snippet": "Your bill is ready.",
+      "body": "Your electricity bill is ready. The payment due date is {{longdate:6}}. Minimum due applies only after the due date.",
+      "receivedAtOffsetDays": -4,
+      "hour": 7,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Finance/Billing",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-fin-6",
+      "providerMessageId": "m-fin-6",
+      "threadId": null,
+      "from": {
+        "name": "Refunds Team",
+        "address": "refunds@shopmart.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Your refund has been processed",
+      "snippet": "A refund was initiated.",
+      "body": "Your refund of 899 has been processed and credited to your original payment method. No action required.",
+      "receivedAtOffsetDays": -7,
+      "hour": 10,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Finance/Billing",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-work-1",
+      "providerMessageId": "m-work-1",
+      "threadId": null,
+      "from": {
+        "name": "Sameer Kulkarni",
+        "address": "sameer.kulkarni@brightstack.io"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Project standup and sprint review",
+      "snippet": "Please review the sprint plan.",
+      "body": "Reminder: the project standup is tomorrow and the sprint review is on {{longdate:4}}. Please review the deliverables before the meeting.",
+      "receivedAtOffsetDays": -1,
+      "hour": 9,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Work",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-work-2",
+      "providerMessageId": "m-work-2",
+      "threadId": null,
+      "from": {
+        "name": "Client Success",
+        "address": "success@acmepartners.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Client report shared for review",
+      "snippet": "The monthly client report is ready.",
+      "body": "The client report for this month has been shared. Please review the numbers and share feedback before the next meeting.",
+      "receivedAtOffsetDays": -3,
+      "hour": 15,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": true,
+      "expected": {
+        "category": "Work",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-work-3",
+      "providerMessageId": "m-work-3",
+      "threadId": null,
+      "from": {
+        "name": "Project Manager",
+        "address": "pm@softworks.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Deliverable deadline this week",
+      "snippet": "The deliverable is due.",
+      "body": "The project deliverable deadline is this week. Please ensure the report is submitted and the review is scheduled.",
+      "receivedAtOffsetDays": -2,
+      "hour": 11,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Work",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-work-4",
+      "providerMessageId": "m-work-4",
+      "threadId": null,
+      "from": {
+        "name": "Team Ops",
+        "address": "ops@softworks.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Weekly project notes",
+      "snippet": "Notes from this week.",
+      "body": "Sharing the weekly project notes. The sprint went well and there are no blockers. Have a good weekend.",
+      "receivedAtOffsetDays": -5,
+      "hour": 17,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Work",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-notif-1",
+      "providerMessageId": "m-notif-1",
+      "threadId": null,
+      "from": {
+        "name": "ShopMart",
+        "address": "no-reply@shopmart.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Your order has been shipped",
+      "snippet": "Your order is on the way.",
+      "body": "Your order #88213 has been shipped and will be delivered in 3 days. Track your order using the link.",
+      "receivedAtOffsetDays": -2,
+      "hour": 14,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Notifications",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-notif-2",
+      "providerMessageId": "m-notif-2",
+      "threadId": null,
+      "from": {
+        "name": "SmartMail Security",
+        "address": "security@smartmail.demo"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Verification code",
+      "snippet": "Use this code to continue.",
+      "body": "Your verification code is 481920. This code expires in 10 minutes. Do not share it with anyone.",
+      "receivedAtOffsetDays": 0,
+      "hour": 8,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Notifications",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-notif-3",
+      "providerMessageId": "m-notif-3",
+      "threadId": null,
+      "from": {
+        "name": "WebMail",
+        "address": "no-reply@webmail.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Reset your password",
+      "snippet": "A password reset was requested.",
+      "body": "A password reset was requested for your account. If this was you, click the link below. If not, ignore this message.",
+      "receivedAtOffsetDays": -1,
+      "hour": 22,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Notifications",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-notif-4",
+      "providerMessageId": "m-notif-4",
+      "threadId": null,
+      "from": {
+        "name": "RideEasy",
+        "address": "receipts@rideeasy.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Your trip receipt",
+      "snippet": "Thank you for riding with us.",
+      "body": "Thanks for riding with us. Your receipt for the trip is attached. Total fare: 260. Have a great day.",
+      "receivedAtOffsetDays": -3,
+      "hour": 19,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": true,
+      "expected": {
+        "category": "Notifications",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-notif-5",
+      "providerMessageId": "m-notif-5",
+      "threadId": null,
+      "from": {
+        "name": "MediCare Clinic",
+        "address": "appointments@medicareclinic.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Appointment confirmed",
+      "snippet": "Your appointment is confirmed.",
+      "body": "Your appointment with Dr. Nisha is confirmed for {{longdate:5}} at 4:30 PM. Please arrive 10 minutes early.",
+      "receivedAtOffsetDays": -2,
+      "hour": 13,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Notifications",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-notif-6",
+      "providerMessageId": "m-notif-6",
+      "threadId": null,
+      "from": {
+        "name": "Account Alerts",
+        "address": "alerts@securemail.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "New sign-in to your account",
+      "snippet": "A new device signed in.",
+      "body": "A new sign-in to your account was detected from an unrecognised device. If this wasn't you, verify your account and secure it now.",
+      "receivedAtOffsetDays": -1,
+      "hour": 7,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Notifications",
+        "priority": "YELLOW"
+      }
+    },
+    {
+      "id": "em-per-1",
+      "providerMessageId": "m-per-1",
+      "threadId": null,
+      "from": {
+        "name": "Rohan",
+        "address": "rohan.mehta@gmail.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Catching up this weekend?",
+      "snippet": "It's been a while!",
+      "body": "Hey, it's been a while. Want to catch up this weekend? Let me know what works for you.",
+      "receivedAtOffsetDays": -2,
+      "hour": 21,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Personal",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-per-2",
+      "providerMessageId": "m-per-2",
+      "threadId": null,
+      "from": {
+        "name": "Ananya",
+        "address": "ananya.k@gmail.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Happy birthday!",
+      "snippet": "Wishing you a great day.",
+      "body": "Happy birthday! Hope you have an amazing day. Let's celebrate soon.",
+      "receivedAtOffsetDays": -1,
+      "hour": 6,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Personal",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-per-3",
+      "providerMessageId": "m-per-3",
+      "threadId": null,
+      "from": {
+        "name": "Dad",
+        "address": "papa.sharma@outlook.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Call me when you are free",
+      "snippet": "Nothing urgent.",
+      "body": "Nothing urgent, just call me when you are free. We can plan the trip.",
+      "receivedAtOffsetDays": -3,
+      "hour": 20,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Personal",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-per-4",
+      "providerMessageId": "m-per-4",
+      "threadId": null,
+      "from": {
+        "name": "Sneha",
+        "address": "sneha.rao@yahoo.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Photos from the trip",
+      "snippet": "Sharing the photos.",
+      "body": "I finally sorted the photos from our trip. Sending them over. Hope you like them!",
+      "receivedAtOffsetDays": -4,
+      "hour": 18,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": true,
+      "expected": {
+        "category": "Personal",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-per-5",
+      "providerMessageId": "m-per-5",
+      "threadId": null,
+      "from": {
+        "name": "Vihaan",
+        "address": "vihaan.dev@proton.me"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Study group tonight?",
+      "snippet": "Are you joining?",
+      "body": "A few of us are meeting for a study group tonight. Are you joining? Let's catch up before the exam.",
+      "receivedAtOffsetDays": 0,
+      "hour": 12,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Personal",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-promo-1",
+      "providerMessageId": "m-promo-1",
+      "threadId": null,
+      "from": {
+        "name": "FashionHub",
+        "address": "deals@fashionhub.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Flash Sale: 40% off everything",
+      "snippet": "Huge discounts this week.",
+      "body": "Flash sale is live! Shop now and save up to 40%. Use promo code SAVE40. Limited time offer. Unsubscribe from these emails.",
+      "receivedAtOffsetDays": -1,
+      "hour": 10,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Promotions",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-promo-2",
+      "providerMessageId": "m-promo-2",
+      "threadId": null,
+      "from": {
+        "name": "TechBazaar",
+        "address": "offers@techbazaar.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Best price on laptops this week only",
+      "snippet": "Deals on electronics.",
+      "body": "Exclusive offer: discount on laptops and accessories. Get free shipping on orders above 999. Shop now. Unsubscribe.",
+      "receivedAtOffsetDays": -3,
+      "hour": 11,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Promotions",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-promo-3",
+      "providerMessageId": "m-promo-3",
+      "threadId": null,
+      "from": {
+        "name": "Foodie",
+        "address": "promo@foodieapp.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Get 50% off your next order",
+      "snippet": "A tasty deal for you.",
+      "body": "Use coupon FOODIE50 for a 50% off deal on your next order. Limited time only. Order now. Unsubscribe.",
+      "receivedAtOffsetDays": -2,
+      "hour": 13,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Promotions",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-promo-4",
+      "providerMessageId": "m-promo-4",
+      "threadId": null,
+      "from": {
+        "name": "TravelMate",
+        "address": "offers@travelmate.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Exclusive offer: book your next trip",
+      "snippet": "Save on your next holiday.",
+      "body": "Exclusive offer for you: save up to 30% on your next booking. Use promo code TRAVEL30. Offer ends soon. Unsubscribe.",
+      "receivedAtOffsetDays": -4,
+      "hour": 9,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Promotions",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-promo-5",
+      "providerMessageId": "m-promo-5",
+      "threadId": null,
+      "from": {
+        "name": "GadgetZone",
+        "address": "deals@gadgetzone.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Clearance sale on accessories",
+      "snippet": "Big savings.",
+      "body": "Clearance sale! Huge discount on all accessories. Buy now and save. Limited time deal. Unsubscribe.",
+      "receivedAtOffsetDays": -6,
+      "hour": 12,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Promotions",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-news-1",
+      "providerMessageId": "m-news-1",
+      "threadId": null,
+      "from": {
+        "name": "The Daily Byte",
+        "address": "newsletter@dailybyte.io"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Weekly Digest: Issue #42",
+      "snippet": "Tech news in 5 minutes.",
+      "body": "Welcome to this week's digest. Top stories in technology, product and engineering. Unsubscribe at any time.",
+      "receivedAtOffsetDays": -1,
+      "hour": 6,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Newsletters",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-news-2",
+      "providerMessageId": "m-news-2",
+      "threadId": null,
+      "from": {
+        "name": "DevWeekly",
+        "address": "weekly@devweekly.dev"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "DevWeekly roundup",
+      "snippet": "This week in developer news.",
+      "body": "Here's your weekly roundup of developer news and tutorials. Unsubscribe from this newsletter.",
+      "receivedAtOffsetDays": -5,
+      "hour": 7,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Newsletters",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-news-3",
+      "providerMessageId": "m-news-3",
+      "threadId": null,
+      "from": {
+        "name": "Campus Bulletin",
+        "address": "bulletin@university.edu"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Campus newsletter — events this month",
+      "snippet": "Upcoming campus events.",
+      "body": "Check out the campus newsletter for events this month. This is a bulletin from the student affairs office. Unsubscribe.",
+      "receivedAtOffsetDays": -4,
+      "hour": 8,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Newsletters",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-news-4",
+      "providerMessageId": "m-news-4",
+      "threadId": null,
+      "from": {
+        "name": "FinTech Insights",
+        "address": "digest@fintechinsights.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "FinTech digest: weekly update",
+      "snippet": "Your weekly fintech update.",
+      "body": "Your weekly update on fintech. This digest covers payments, banking and regulation. Unsubscribe here.",
+      "receivedAtOffsetDays": -6,
+      "hour": 6,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Newsletters",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-spam-1",
+      "providerMessageId": "m-spam-1",
+      "threadId": null,
+      "from": {
+        "name": "Lucky Draw",
+        "address": "winner@luckydraw.biz"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "You have won a cash prize!",
+      "snippet": "Claim your prize now.",
+      "body": "Congratulations! You have won a cash prize. Click to claim your prize now. This is a limited lucky winner offer.",
+      "receivedAtOffsetDays": -2,
+      "hour": 4,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Spam",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-spam-2",
+      "providerMessageId": "m-spam-2",
+      "threadId": null,
+      "from": {
+        "name": "Home Income",
+        "address": "offer@homeincome.cc"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Earn money from home",
+      "snippet": "No experience needed.",
+      "body": "Earn money from home with no credit check. Guaranteed loan and earn extra cash daily. Double your income now.",
+      "receivedAtOffsetDays": -3,
+      "hour": 3,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Spam",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-spam-3",
+      "providerMessageId": "m-spam-3",
+      "threadId": null,
+      "from": {
+        "name": "PharmaPlus",
+        "address": "sales@pharmaplus.top"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Miracle cure available now",
+      "snippet": "Order today.",
+      "body": "A miracle supplement is available. Risk free and guaranteed. Order now and get a free bonus.",
+      "receivedAtOffsetDays": -5,
+      "hour": 2,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Spam",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-spam-4",
+      "providerMessageId": "m-spam-4",
+      "threadId": null,
+      "from": {
+        "name": "Stock Alerts",
+        "address": "tips@fastmoney.xyz"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Penny stock to double this week",
+      "snippet": "Act fast.",
+      "body": "Our penny stock pick will double your income. This pre-approved opportunity is guaranteed. Act now, risk free.",
+      "receivedAtOffsetDays": -7,
+      "hour": 5,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Spam",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-phish-1",
+      "providerMessageId": "m-phish-1",
+      "threadId": null,
+      "from": {
+        "name": "PayPal Security",
+        "address": "security@paypal-verify.info"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Your account will be suspended",
+      "snippet": "Verify your account immediately.",
+      "body": "Dear customer, we detected unusual activity. Your account will be suspended. Verify your account immediately by confirming your password at the link below.",
+      "receivedAtOffsetDays": -1,
+      "hour": 3,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Suspected Phishing",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-phish-2",
+      "providerMessageId": "m-phish-2",
+      "threadId": null,
+      "from": {
+        "name": "HDFC Bank Alerts",
+        "address": "hdfcbank.alerts@gmail.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Confirm your identity to avoid suspension",
+      "snippet": "Immediate action required.",
+      "body": "Dear member, to avoid suspension please confirm your identity and update your billing. Share your OTP to verify your account immediately.",
+      "receivedAtOffsetDays": -2,
+      "hour": 5,
+      "minute": 0,
+      "isUnread": true,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Suspected Phishing",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-phish-3",
+      "providerMessageId": "m-phish-3",
+      "threadId": null,
+      "from": {
+        "name": "Apple Support",
+        "address": "support@apple-id-secure.com"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Unusual sign-in — verify now",
+      "snippet": "Your Apple ID is locked.",
+      "body": "Your account has been locked due to an unauthorized login. Sign in to verify and click the link below to confirm your account immediately.",
+      "receivedAtOffsetDays": -3,
+      "hour": 4,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Suspected Phishing",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-phish-4",
+      "providerMessageId": "m-phish-4",
+      "threadId": null,
+      "from": {
+        "name": "Rewards",
+        "address": "rewards@getrewards.info"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Security Alert: Verify your account to claim reward",
+      "snippet": "Confirm to receive your reward.",
+      "body": "Your account needs verification to receive your reward. Verify your account today to claim it.",
+      "receivedAtOffsetDays": -4,
+      "hour": 6,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Suspected Phishing",
+        "priority": null
+      }
+    },
+    {
+      "id": "em-other-1",
+      "providerMessageId": "m-other-1",
+      "threadId": null,
+      "from": {
+        "name": "Notifications",
+        "address": "hello@strangedomain.co"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Important",
+      "snippet": "Please review.",
+      "body": "Please see the details and get back to us if required.",
+      "receivedAtOffsetDays": -2,
+      "hour": 8,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Other",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-other-2",
+      "providerMessageId": "m-other-2",
+      "threadId": null,
+      "from": {
+        "name": "Events Desk",
+        "address": "events@nebulaworks.net"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Save the date",
+      "snippet": "An event is coming up.",
+      "body": "Something is happening soon. We will share the exact schedule sometime. Keep an eye out.",
+      "receivedAtOffsetDays": -1,
+      "hour": 16,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Other",
+        "priority": "GREEN"
+      }
+    },
+    {
+      "id": "em-other-3",
+      "providerMessageId": "m-other-3",
+      "threadId": null,
+      "from": {
+        "name": "Unknown Sender",
+        "address": "contact@mysterybox.net"
+      },
+      "to": [
+        {
+          "name": "Demo Student",
+          "address": "demo.student@smartmail.demo"
+        }
+      ],
+      "subject": "Regarding our earlier conversation",
+      "snippet": "Following up.",
+      "body": "Following up on our earlier conversation. Let me know how you would like to proceed.",
+      "receivedAtOffsetDays": -3,
+      "hour": 14,
+      "minute": 0,
+      "isUnread": false,
+      "hasAttachments": false,
+      "expected": {
+        "category": "Other",
+        "priority": "GREEN"
+      }
+    }
+  ]
+}
