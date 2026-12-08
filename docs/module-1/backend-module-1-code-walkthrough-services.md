@@ -22,7 +22,7 @@ api/routes/*.py
       -> token_encryption  Fernet key ring for refresh tokens
   -> email_service       filtering, overrides, feedback, reclassify
       -> classification  pure deterministic rules engine
-      -> serializers     ORM -> camelCase wire contract
+      -> serializers     ORM -> push camelCase wire contract
   -> analytics_service   dashboard summary and distributions
   -> ai/service          consent-gated, advisory AI analysis
       -> ai/providers    strict output schema + local mock provider

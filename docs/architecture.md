@@ -37,7 +37,11 @@ email metadata ──► rules engine ──► (optional) AI adapter ──► 
    deterministic **mock** provider — no external service is ever contacted and no
    provider can mutate state: output is validated against a strict Pydantic schema
    (`extra="forbid"`), never written to storage, and never applied to the mailbox.
-3. Results are merged with the rules engine as **authoritative**: on disagreement the
+3. A separately trained, local **ML classifier** can also return an advisory
+   prediction for raw message content via `POST /emails/predict-classification`.
+   Its TF-IDF features and model never leave the process; it writes no state and
+   flags low-confidence or disagreeing results for manual review.
+4. Results are merged with the rules engine as **authoritative**: on disagreement the
    rules result wins, `recommended` follows the rules, and the message is flagged
    `needsReview`.
 

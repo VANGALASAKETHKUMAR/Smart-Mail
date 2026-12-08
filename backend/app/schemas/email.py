@@ -19,6 +19,11 @@ class EmailAddressOut(CamelModel):
     address: str
 
 
+class EmailAddressIn(CamelModel):
+    name: str = ""
+    address: str
+
+
 class ClassificationOut(CamelModel):
     priority: Priority | None
     category: str
@@ -61,6 +66,32 @@ class ClassificationPatchIn(CamelModel):
 
 class FeedbackIn(CamelModel):
     verdict: Verdict
+
+
+class ClassificationPredictIn(CamelModel):
+    from_: EmailAddressIn = Field(alias="from")
+    subject: str = ""
+    snippet: str = ""
+    body: str = ""
+    received_at: str | None = None
+    has_attachments: bool = False
+
+
+class MLPredictionOut(CamelModel):
+    category: str
+    priority: Priority | None
+    confidence: float
+    category_confidence: float
+    priority_confidence: float
+    explanation: str
+    suggested_action: str
+    detected_deadline: str | None
+    needs_review: bool
+    classifier_version: str
+    classified_at: datetime
+    rule_category: str
+    rule_priority: Priority | None
+    agrees_with_rules: bool
 
 
 def validate_category(category: str) -> bool:

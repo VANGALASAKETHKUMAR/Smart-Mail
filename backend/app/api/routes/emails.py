@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from datetime import datetime, timezone
+
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
 from sqlalchemy.orm import Session
 
@@ -12,11 +14,14 @@ from app.schemas.common import Paginated
 from app.schemas.email import (
     ClassificationOut,
     ClassificationPatchIn,
+    ClassificationPredictIn,
     EmailListItemOut,
     EmailOut,
     FeedbackIn,
+    MLPredictionOut,
 )
-from app.services import email_service
+from app.services import email_service, ml_classifier
+from app.services.classification import RuleInput
 from app.services.email_service import EmailQuery
 
 router = APIRouter(prefix="/emails", tags=["emails"])
@@ -60,6 +65,45 @@ def list_emails(
 def reset_demo(current: User = Depends(get_current_user), db: Session = Depends(get_db)) -> Response:
     email_service.reset_overrides(db, current)
     return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@router.post("/predict-classification", response_model=MLPredictionOut)
+def predict_classification(
+    payload: ClassificationPredictIn,
+    current: User = Depends(get_current_user),
+) -> dict:
+    received_at = payload.received_at or datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    email = RuleInput(
+        from_name=payload.from_.name,
+        from_address=payload.from_.address,
+        subject=payload.subject,
+        snippet=payload.snippet,
+        body=payload.body,
+        received_at=received_at,
+        has_attachments=payload.has_attachments,
+    )
+    try:
+        prediction = ml_classifier.predict(email)
+    except ml_classifier.ModelNotFoundError as exc:
+        raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail=str(exc)) from exc
+    except ml_classifier.ModelLoadError as exc:
+        raise HTTPException(status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, detail=str(exc)) from exc
+    return {
+        "category": prediction.category,
+        "priority": prediction.priority,
+        "confidence": prediction.confidence,
+        "category_confidence": prediction.category_confidence,
+        "priority_confidence": prediction.priority_confidence,
+        "explanation": prediction.explanation,
+        "suggested_action": prediction.suggested_action,
+        "detected_deadline": prediction.detected_deadline,
+        "needs_review": prediction.needs_review,
+        "classifier_version": prediction.classifier_version,
+        "classified_at": prediction.classified_at,
+        "rule_category": prediction.rule_category,
+        "rule_priority": prediction.rule_priority,
+        "agrees_with_rules": prediction.agrees_with_rules,
+    }
 
 
 @router.get("/{email_id}", response_model=EmailOut)

@@ -42,6 +42,10 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# Trained ML artifacts
+**/models/*.joblib
+**/models/*.metrics.json
+
 # Test / coverage
 coverage/
 coverage.xml

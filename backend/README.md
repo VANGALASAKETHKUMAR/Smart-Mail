@@ -37,12 +37,40 @@ overrides/feedback, preferences, data export/delete and analytics totals.
 `app/services/demo_data.py` instead of calling Google. With a real OAuth client
 configured, Phase 5 will upsert the account from the OAuth callback instead.
 
+## Advisory ML classifier
+
+A local TF-IDF + logistic-regression model can provide a second opinion on
+category and priority. It **never replaces the rules engine**, never writes to
+storage, and is only exposed through `POST /api/v1/emails/predict-classification`.
+No email content leaves the process, and the endpoint does not require AI
+consent.
+
+Train the model from the backend directory:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\train_mail_classifier.py
+```
+
+Training uses synthetic examples generated from the documented rules plus the
+shared fixture emails. Use `--include-overrides` to add manual UI corrections
+from the configured database, and `--database-url` to read a different one:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\train_mail_classifier.py --include-overrides
+```
+
+The artifact is written to `models/mail_classifier.joblib` (ignored by git) and
+metrics to `models/mail_classifier.metrics.json`. The holdout and fixture
+accuracy are printed after training. Use `ML_MODEL_PATH` to store it elsewhere
+and `ML_REVIEW_THRESHOLD` to control the advisory review flag.
+
 ## Configuration
 
 All settings come from environment variables / `.env` (see `.env.example`):
 `DATABASE_URL`, `SECRET_KEY` (≥ 32 bytes), `ACCESS_TOKEN_EXPIRE_MINUTES`,
 `CORS_ORIGINS`, `DEMO_MODE`, `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` /
-`GOOGLE_REDIRECT_URI`. Never commit a real `.env`.
+`GOOGLE_REDIRECT_URI`, `ML_MODEL_PATH`, `ML_REVIEW_THRESHOLD` (0–1). Never
+commit a real `.env`.
 
 ## Layout
 
@@ -54,9 +82,11 @@ backend/
     db/             # base.py, session.py
     models/         # SQLAlchemy models
     schemas/        # Pydantic request/response models (camelCase JSON)
-    services/       # auth, accounts, emails, analytics, demo data, serializers
+    services/       # auth, accounts, emails, analytics, ML classifier, demo data, serializers
     main.py         # FastAPI app
   migrations/       # Alembic
+  models/           # Trained classifier artifact (gitignored)
+  scripts/          # Training entry point
   tests/            # Pytest
 ```
 

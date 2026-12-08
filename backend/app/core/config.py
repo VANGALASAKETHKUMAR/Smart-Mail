@@ -90,6 +90,9 @@ class Settings(BaseSettings):
     ai_provider: str = "mock"
     ai_consent_version: str = "1.0"
 
+    ml_model_path: str = "models/mail_classifier.joblib"
+    ml_review_threshold: float = 0.55
+
     @field_validator("environment", mode="before")
     @classmethod
     def _normalize_environment(cls, value: object) -> object:
@@ -100,6 +103,13 @@ class Settings(BaseSettings):
         """
         if isinstance(value, str):
             return value.strip().lower()
+        return value
+
+    @field_validator("ml_review_threshold")
+    @classmethod
+    def _validate_ml_review_threshold(cls, value: float) -> float:
+        if not 0 <= value <= 1:
+            raise ValueError("ML_REVIEW_THRESHOLD must be between 0 and 1")
         return value
 
     @field_validator("trusted_proxies")

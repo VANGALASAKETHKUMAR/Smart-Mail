@@ -103,6 +103,7 @@ within one run) are skipped.
 | POST | `/emails/{id}/feedback` | yes | `{ verdict: "correct" \| "incorrect" }` |
 | POST | `/emails/{id}/reclassify` | yes | Re-run the rules engine on one message; overrides preserved |
 | POST | `/emails/reset-demo` | yes | Clear all manual overrides (204) |
+| POST | `/emails/predict-classification` | yes | Advisory ML prediction for raw message content; never writes state |
 
 **`GET /emails` query params:** `search`, `category`, `priority`
 (`RED|YELLOW|GREEN|N/A|all`), `reviewOnly`, `unreadOnly`, `sender`, `dateFrom`,
@@ -113,6 +114,38 @@ within one run) are skipped.
 forces `priority: null`.
 
 Paginated response: `{ items, total, page, pageSize, totalPages }`.
+
+### Advisory ML classifier
+
+`POST /emails/predict-classification` accepts raw message fields (nothing is
+stored):
+
+```json
+{
+  "from": { "name": "Registrar", "address": "registrar@northfield.edu" },
+  "subject": "Assignment 3 submission deadline",
+  "snippet": "Due soon",
+  "body": "The assignment submission deadline is in 2 days.",
+  "receivedAt": "2026-03-01T09:00:00Z",
+  "hasAttachments": false
+}
+```
+
+`receivedAt` defaults to the current UTC time. The response contains
+`category`, `priority`, `confidence`, `categoryConfidence`,
+`priorityConfidence`, `explanation`, `suggestedAction`, `detectedDeadline`,
+`needsReview`, `classifierVersion`, `classifiedAt`, and the comparison against
+the rules engine: `ruleCategory`, `rulePriority`, `agreesWithRules`.
+
+`needsReview` is `true` when ML confidence is below the configured
+`ML_REVIEW_THRESHOLD` or when the prediction disagrees with the rules result.
+The result is **advisory only**: the rules engine remains authoritative, and no
+classification, feedback, or mailbox state is written. Bulk categories always
+return `priority: null`.
+
+Errors: `401` without a bearer token, `422` for an invalid payload, `503` when
+no model has been trained at `ML_MODEL_PATH`, and `500` for an incompatible or
+corrupt artifact.
 
 ## Analytics
 
